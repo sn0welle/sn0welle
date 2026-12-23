@@ -38,8 +38,9 @@
            <div></div>
    <p> - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -</p>
                <h1> CHECK MY STRAWPAGE FOR EVERYTHING ELSE!! </h1>
-      <h5> strawpage still being built! please wait!</h5>
-      <div></div>
+      <a href="https://ch3rrypages.straw.page/">strawpage!</a>
+
+   
 <div> </div>
 
 <div align="center">
